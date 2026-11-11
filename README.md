@@ -1856,10 +1856,10 @@ XX gate
 ```javascript
 [
 
-    ["cos(theta)",0,0,"-i*sin(theta)"],
-    [0,"cos(theta)","-i*sin(theta)",0],
-    [0,"-i*sin(theta)","cos(theta)",0],
-    ["-i*sin(theta)",0,0,"cos(theta)"]
+    ["cos(theta/2)",0,0,"-i*sin(theta/2)"],
+    [0,"cos(theta/2)","-i*sin(theta/2)",0],
+    [0,"-i*sin(theta/2)","cos(theta/2)",0],
+    ["-i*sin(theta/2)",0,0,"cos(theta/2)"]
 ]
 ```
 
@@ -1887,10 +1887,10 @@ YY gate
 ```javascript
 [
 
-    ["cos(theta)",0,0,"i*sin(theta)"],
-    [0,"cos(theta)","-i*sin(theta)",0],
-    [0,"-i*sin(theta)","cos(theta)",0],
-    ["i*sin(theta)",0,0,"cos(theta)"]
+    ["cos(theta/2)",0,0,"i*sin(theta/2)"],
+    [0,"cos(theta/2)","-i*sin(theta/2)",0],
+    [0,"-i*sin(theta/2)","cos(theta/2)",0],
+    ["i*sin(theta/2)",0,0,"cos(theta/2)"]
 ]
 ```
 
